@@ -1,6 +1,10 @@
 .venv/
 __pycache__/
 *.pyc
+# 工具缓存（别依赖各人的全局 gitignore，显式忽略更稳）
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
 sessions/
 src/
 dist/
