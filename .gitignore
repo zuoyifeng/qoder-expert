@@ -1,17 +1,8 @@
-# 依赖
-node_modules/
-
-# 构建产物
-dist/
-
-# demo 运行时生成的落盘数据
+.venv/
+__pycache__/
+*.pyc
 sessions/
-
-# 日志
-*.log
-
-# macOS
+src/
+dist/
+*.egg-info/
 .DS_Store
-
-# JetBrains IDE 个人配置
-.idea/
